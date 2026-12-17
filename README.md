@@ -25,11 +25,11 @@ This repository contains 8 Python programming assignments for Engineering Chemis
 
 | No. | Assignment Title | Documentation | Source Code |
 | :--- | :--- | :--- | :--- |
-| 1 | Water Analysis and Hardness Calculation | [assignment1.md](assignment1.md) | [assignment1.py](assignment1.py) |
-| 2 | Boiler Water Treatment and Softening | [assignment2.md](assignment2.md) | [assignment2.py](assignment2.py) |
-| 3 | Lubricants and Their Properties | [assignment3.md](assignment3.md) | [assignment3.py](assignment3.py) |
-| 4 | Polymer Classification and Identification | [assignment4.md](assignment4.md) | [assignment4.py](assignment4.py) |
-| 5 | Periodic Properties and Electronic Configuration | [assignment5.md](assignment5.md) | [assignment5.py](assignment5.py) |
-| 6 | Wavelength to Frequency Conversion | [assignment6.md](assignment6.md) | [assignment6.py](assignment6.py) |
-| 7 | Beer-Lambert Law Calculator (UV Spectroscopy) | [assignment7.md](assignment7.md) | [assignment7.py](assignment7.py) |
-| 8 | IR Functional Group Identification | [assignment8.md](assignment8.md) | [assignment8.py](assignment8.py) |
+| 1 | Water Analysis and Hardness Calculation | [View](assignment1.md) | [Python](assignment1.py) |
+| 2 | Boiler Water Treatment and Softening | [View](assignment2.md) | [Python](assignment2.py) |
+| 3 | Lubricants and Their Properties | [View](assignment3.md) | [Python](assignment3.py) |
+| 4 | Polymer Classification and Identification | [View](assignment4.md) | [Python](assignment4.py) |
+| 5 | Periodic Properties and Electronic Configuration | [View](assignment5.md) | [Python](assignment5.py) |
+| 6 | Wavelength to Frequency Conversion | [View](assignment6.md) | [Python](assignment6.py) |
+| 7 | Beer-Lambert Law Calculator (UV Spectroscopy) | [View](assignment7.md) | [Python](assignment7.py) |
+| 8 | IR Functional Group Identification | [View](assignment8.md) | [Python](assignment8.py) |
